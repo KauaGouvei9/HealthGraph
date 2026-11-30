@@ -26,79 +26,36 @@
 
 ## Como rodar
 
-Leva uns 5 minutos na primeira vez, por causa do download da imagem do Neo4j. O ETL em si roda em cerca de 1 minuto.
-
 **Versões usadas**
 
 | Ferramenta | Versão |
 |---|---|
 | Python | 3.14.4 |
-| pandas | 3.1.1 |
-| pdfplumber | 0.11.11 |
-| neo4j (driver Python) | 6.4.1 |
-| python-dotenv | 1.2.4 |
-| jupyterlab | 4.6.6 |
-| Neo4j | 5.26.34 Community (imagem Docker `neo4j:5.26.34`, com APOC) |
-| Docker | 29.1.3 |
-| Docker Compose | 2.40.3 |
+| pandas / pdfplumber / neo4j (driver) | 3.1.1 / 0.11.11 / 6.4.1 |
+| python-dotenv / jupyterlab | 1.2.4 / 4.6.6 |
+| Neo4j | 5.26.34 Community, imagem Docker `neo4j:5.26.34` com APOC |
+| Docker / Docker Compose | 29.1.3 / 2.40.3 |
 
-Testado no Ubuntu. As versões das bibliotecas estão fixas no `requirements.txt` e a do Neo4j no `docker-compose.yml`.
-
-**1. Subir o Neo4j**
-
-Na pasta do projeto:
+**Comandos**, na pasta do projeto:
 
 ```bash
+# 1. sobe o Neo4j e espera o STATUS ficar (healthy)
 docker compose up -d
 docker compose ps
-```
 
-Repita o `docker compose ps` até a coluna STATUS mostrar `(healthy)`. Só então siga para o passo 3, porque o notebook conecta no banco logo na primeira célula.
-
-O Neo4j Browser fica em http://localhost:7474, com usuário `neo4j` e senha `neo4j12345`.
-
-**2. Instalar as bibliotecas**
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate        # no Windows: .venv\Scripts\activate
+# 2. instala as bibliotecas (versões fixas no requirements.txt)
 pip install -r requirements.txt
-```
 
-**3. Rodar o ETL**
-
-```bash
+# 3. abre o notebook e roda todas as células
 jupyter lab etl.ipynb
 ```
 
-No Jupyter, use **Kernel → Restart Kernel and Run All Cells**. No VS Code, abra o `etl.ipynb`, escolha o Python do `.venv` como kernel e use **Restart** e **Run All**.
+O notebook precisa rodar **na mesma máquina do Docker** (Jupyter ou VS Code), porque conecta no Neo4j em `localhost:7687`. No Colab ele não alcança esse endereço.
 
-O notebook lê os PDFs, gera as tabelas em `data/processed/`, carrega no Neo4j e confere o resultado. Deu certo se, na seção 4 (Validação), aparecer:
-- 6 Curso, 42 Departamento e 356 Disciplina;
-- `ok = True` em todas as linhas das checagens 3 e 4;
-- `0` duplicados e `0` problemas.
-
-**4. Rodar as consultas**
-
-Abra http://localhost:7474 e cole as consultas de `cypher/queries.cypher`, uma por vez.
-
-**Para desligar**
-
-```bash
-docker compose down      # desliga o Neo4j (os dados ficam salvos)
-docker compose down -v   # desliga e apaga o banco
-```
-
-**Se der erro**
-
-| Erro | O que fazer |
-|---|---|
-| `ServiceUnavailable` na primeira célula | O Neo4j ainda não subiu. Espere o `(healthy)` no `docker compose ps`. |
-| `AuthError` / `Unauthorized` | O volume tem um banco antigo com outra senha. Rode `docker compose down -v` e `docker compose up -d`. |
-| Porta 7474 ou 7687 em uso | Outro Neo4j está rodando. Veja com `docker ps` e pare o outro container. |
-| `ModuleNotFoundError` | O kernel do notebook não é o Python do `.venv`. Troque o kernel e rode de novo. |
-
-Para usar outra senha, crie um arquivo `.env` na raiz com `NEO4J_PASSWORD=sua_senha` antes do passo 1. O notebook lê o mesmo `.env`.
+- Neo4j Browser: http://localhost:7474, usuário `neo4j`, senha `neo4j12345`.
+- Consultas para colar no Browser: `cypher/queries.cypher`.
+- Deu certo se a seção 4 do notebook (Validação) mostrar `ok = True` em todas as linhas e `0` duplicados e problemas.
+- Para desligar: `docker compose down`. Para apagar o banco também: `docker compose down -v`.
 
 ## Sobre o trabalho
 
