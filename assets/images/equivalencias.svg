@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="1240" viewBox="130 -220 812 1240" font-family="Open Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="seta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#959aa1"/></marker></defs>
+<line x1="227.3" y1="369.8" x2="336.6" y2="281.5" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="282.0" y="321.7" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-38.9 282.0 325.7)">OFERECE</text>
+<line x1="415.3" y1="243.2" x2="557.8" y2="212.1" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="486.6" y="223.6" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(-12.3 486.6 227.6)">EQUIVALE_A</text>
+<line x1="783.5" y1="248.2" x2="647.3" y2="213.6" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="715.4" y="226.9" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(14.3 715.4 230.9)">OFERECE</text>
+<line x1="236.9" y1="389.7" x2="349.9" y2="365.0" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="293.4" y="373.4" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-12.3 293.4 377.4)">OFERECE</text>
+<line x1="437.8" y1="345.8" x2="580.3" y2="314.6" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="509.0" y="326.2" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(-12.3 509.0 330.2)">EQUIVALE_A</text>
+<line x1="783.1" y1="270.3" x2="670.1" y2="295.0" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="726.6" y="278.6" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-12.3 726.6 282.6)">OFERECE</text>
+<line x1="236.5" y1="411.8" x2="372.7" y2="446.4" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="304.6" y="425.1" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(14.3 304.6 429.1)">OFERECE</text>
+<line x1="460.2" y1="448.4" x2="602.7" y2="417.2" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="531.5" y="428.8" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(-12.3 531.5 432.8)">EQUIVALE_A</text>
+<line x1="792.7" y1="290.2" x2="683.4" y2="378.5" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="738.0" y="330.3" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-38.9 738.0 334.3)">OFERECE</text>
+<line x1="190.0" y1="352.0" x2="190.0" y2="266.8" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="190.0" y="305.4" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-90.0 190.0 309.4)">OFERECE</text>
+<line x1="190.0" y1="176.8" x2="190.0" y2="65.2" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="190.0" y="117.0" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(-90.0 190.0 121.0)">EQUIVALE_A</text>
+<line x1="190.0" y1="-112.0" x2="190.0" y2="-26.8" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="190.0" y="-73.4" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(90.0 190.0 -69.4)">OFERECE</text>
+<line x1="190.0" y1="448.0" x2="190.0" y2="533.2" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="190.0" y="486.6" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(90.0 190.0 490.6)">OFERECE</text>
+<line x1="190.0" y1="623.2" x2="190.0" y2="734.8" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="190.0" y="675.0" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(90.0 190.0 679.0)">EQUIVALE_A</text>
+<line x1="190.0" y1="912.0" x2="190.0" y2="826.8" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="190.0" y="865.4" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-90.0 190.0 869.4)">OFERECE</text>
+<line x1="845.0" y1="305.6" x2="868.2" y2="376.3" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="856.6" y="337.0" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(71.8 856.6 341.0)">OFERECE</text>
+<line x1="882.5" y1="464.0" x2="882.5" y2="554.0" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="882.5" y="505.0" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(90.0 882.5 509.0)">EQUIVALE_A</text>
+<line x1="845.0" y1="714.4" x2="868.2" y2="643.7" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="856.6" y="675.0" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-71.8 856.6 679.0)">OFERECE</text>
+<line x1="815.0" y1="305.6" x2="791.8" y2="376.3" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="803.4" y="337.0" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-71.8 803.4 341.0)">OFERECE</text>
+<line x1="777.5" y1="464.0" x2="777.5" y2="554.0" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="777.5" y="505.0" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(90.0 777.5 509.0)">EQUIVALE_A</text>
+<line x1="815.0" y1="714.4" x2="791.8" y2="643.7" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="803.4" y="675.0" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(71.8 803.4 679.0)">OFERECE</text>
+<line x1="784.2" y1="774.3" x2="669.1" y2="810.3" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="726.6" y="788.3" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-17.4 726.6 792.3)">OFERECE</text>
+<line x1="583.2" y1="837.1" x2="438.7" y2="882.3" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="511.0" y="855.7" text-anchor="middle" font-size="9" fill="#c9a227" transform="rotate(-17.4 511.0 859.7)">EQUIVALE_A</text>
+<line x1="235.8" y1="945.7" x2="350.9" y2="909.7" stroke="#959aa1" stroke-width="1.4" marker-end="url(#seta)"/>
+<text x="293.4" y="923.7" text-anchor="middle" font-size="9" fill="#959aa1" transform="rotate(-17.4 293.4 927.7)">OFERECE</text>
+<circle cx="372.4" cy="252.6" r="44" fill="#ff8fc1"/>
+<text x="372.4" y="255.6" text-anchor="middle" font-size="8.6" fill="#1a1b1d">BIOQUÍMICA I</text>
+<circle cx="602.8" cy="202.2" r="44" fill="#ff8fc1"/>
+<text x="602.8" y="200.1" text-anchor="middle" font-size="8.6" fill="#1a1b1d">BIOQUÍMICA</text>
+<text x="602.8" y="210.4" text-anchor="middle" font-size="8.6" fill="#1a1b1d">III</text>
+<circle cx="394.8" cy="355.2" r="44" fill="#ff8fc1"/>
+<text x="394.8" y="353.0" text-anchor="middle" font-size="8.6" fill="#1a1b1d">BACTERIOLOGIA</text>
+<text x="394.8" y="363.4" text-anchor="middle" font-size="8.6" fill="#1a1b1d">V</text>
+<circle cx="625.2" cy="304.8" r="44" fill="#ff8fc1"/>
+<text x="625.2" y="302.6" text-anchor="middle" font-size="8.6" fill="#1a1b1d">BACTERIOLOGIA</text>
+<text x="625.2" y="313.0" text-anchor="middle" font-size="8.6" fill="#1a1b1d">III</text>
+<circle cx="417.2" cy="457.8" r="44" fill="#ff8fc1"/>
+<text x="417.2" y="460.8" text-anchor="middle" font-size="8.6" fill="#1a1b1d">VIROLOGIA II</text>
+<circle cx="647.6" cy="407.4" r="44" fill="#ff8fc1"/>
+<text x="647.6" y="410.4" text-anchor="middle" font-size="8.6" fill="#1a1b1d">VIROLOGIA III</text>
+<circle cx="190.0" cy="220.8" r="44" fill="#ff8fc1"/>
+<text x="190.0" y="218.6" text-anchor="middle" font-size="8.6" fill="#1a1b1d">PATOLOGIA</text>
+<text x="190.0" y="229.0" text-anchor="middle" font-size="8.6" fill="#1a1b1d">GERAL III</text>
+<circle cx="190.0" cy="19.2" r="44" fill="#ff8fc1"/>
+<text x="190.0" y="17.0" text-anchor="middle" font-size="8.6" fill="#1a1b1d">PATOLOGIA</text>
+<text x="190.0" y="27.4" text-anchor="middle" font-size="8.6" fill="#1a1b1d">GERAL IV</text>
+<circle cx="190.0" cy="579.2" r="44" fill="#ff8fc1"/>
+<text x="190.0" y="577.1" text-anchor="middle" font-size="8.6" fill="#1a1b1d">FARMACOLOGIA</text>
+<text x="190.0" y="587.4" text-anchor="middle" font-size="8.6" fill="#1a1b1d">BÁSICA</text>
+<circle cx="190.0" cy="780.8" r="44" fill="#ff8fc1"/>
+<text x="190.0" y="778.6" text-anchor="middle" font-size="8.6" fill="#1a1b1d">FARMACOLOGIA</text>
+<text x="190.0" y="789.0" text-anchor="middle" font-size="8.6" fill="#1a1b1d">BÁSICA I</text>
+<circle cx="882.5" cy="420.0" r="44" fill="#ff8fc1"/>
+<text x="882.5" y="423.0" text-anchor="middle" font-size="8.6" fill="#1a1b1d">EMBRIOLOGIA</text>
+<circle cx="882.5" cy="600.0" r="44" fill="#ff8fc1"/>
+<text x="882.5" y="597.9" text-anchor="middle" font-size="8.6" fill="#1a1b1d">EMBRIOLOGIA</text>
+<text x="882.5" y="608.2" text-anchor="middle" font-size="8.6" fill="#1a1b1d">VI</text>
+<circle cx="777.5" cy="420.0" r="44" fill="#ff8fc1"/>
+<text x="777.5" y="423.0" text-anchor="middle" font-size="8.6" fill="#1a1b1d">IMUNOLOGIA</text>
+<circle cx="777.5" cy="600.0" r="44" fill="#ff8fc1"/>
+<text x="777.5" y="597.9" text-anchor="middle" font-size="8.6" fill="#1a1b1d">IMUNOLOGIA</text>
+<text x="777.5" y="608.2" text-anchor="middle" font-size="8.6" fill="#1a1b1d">III</text>
+<circle cx="625.2" cy="824.0" r="44" fill="#ff8fc1"/>
+<text x="625.2" y="821.9" text-anchor="middle" font-size="8.6" fill="#1a1b1d">PATOLOGIA</text>
+<text x="625.2" y="832.2" text-anchor="middle" font-size="8.6" fill="#1a1b1d">GERAL II</text>
+<circle cx="394.8" cy="896.0" r="44" fill="#ff8fc1"/>
+<text x="394.8" y="893.9" text-anchor="middle" font-size="8.6" fill="#1a1b1d">PATOLOGIA</text>
+<text x="394.8" y="904.2" text-anchor="middle" font-size="8.6" fill="#1a1b1d">GERAL</text>
+<circle cx="190.0" cy="400.0" r="48" fill="#fca357"/>
+<text x="190.0" y="403.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1a1b1d">BIOMEDICINA</text>
+<circle cx="190.0" cy="-160.0" r="48" fill="#fca357"/>
+<text x="190.0" y="-156.3" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1a1b1d">FARMÁCIA</text>
+<circle cx="830.0" cy="260.0" r="48" fill="#fca357"/>
+<text x="830.0" y="257.4" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1a1b1d">MEDICINA</text>
+<text x="830.0" y="270.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1a1b1d">VETERINÁRIA</text>
+<circle cx="830.0" cy="760.0" r="48" fill="#fca357"/>
+<text x="830.0" y="763.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1a1b1d">ODONTOLOGIA</text>
+<circle cx="190.0" cy="960.0" r="48" fill="#fca357"/>
+<text x="190.0" y="963.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1a1b1d">ENFERMAGEM</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjNjJjOWNjZi1mOGZmLTQzOTMtODQ3ZS03NGJkYmI3YmEzYzkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCJPtBWLuXUcL0h3FKv2sCEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowZTIzMDBkZS1mYzk4LTQ3YzUtOWY0OC00YzhiNjU0OWM2YTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoxMK8h3blkgXaRamHrTyKWwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggBnU/aI71pi+C95X4IOJKMGPa8S03cXWGa+mS84L4TCWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCj083mvmxn4x5awOG/Qc7AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBdrOTtGKdGYJrs+Mp7CS2Fs8LpUECBp0RvKww1qbgM0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSk5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM2MmM5Y2NmLWY4ZmYtNDM5My04NDdlLTc0YmRiYjdiYTNjOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE4MmRjZDczLTBlZGMtNDk0MS04NjlmLThkZGY2NmUyYWQ5N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAGdT9ojvWmL4L3lfgg4kowY9rxLTdxdYZr6ZLzgvhMJaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg67JapQt2OJRJy9Ull92WwPgbRil31LDYA95AshF+63qiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggwSeWHZ/JivBubp37jmTe51cfQrjojMFQOh8Ji8fPy110Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQO1NrQdZ9Tr9fA8JDdLMNRLEHGC9AWx8rJZjVc+g/TNwjSUGWYQxl+rFM/DJgSI+UCwm11QQVME9JftfOO4rqLg=</c2pa:manifest></metadata></svg>

@@ -40,8 +40,8 @@ RETURN cur, ofe, disc, dep, depto, depende, req, eq, equiv;
 
 // 6. Equivalências entre cursos (data/equivalencias.csv).
 // Mesmo nome base, mesmo departamento e mesma carga horária.
-MATCH (curA:Curso)-[:OFERECE]->(discA:Disciplina)-[eq:EQUIVALE_A]->(discB:Disciplina)<-[:OFERECE]-(curB:Curso)
-RETURN curA, discA, eq, discB, curB;
+MATCH (curA:Curso)-[ofeA:OFERECE]->(discA:Disciplina)-[eq:EQUIVALE_A]->(discB:Disciplina)<-[ofeB:OFERECE]-(curB:Curso)
+RETURN curA, ofeA, discA, eq, discB, ofeB, curB;
 
 
 // 7. Disciplinas que mais trancam a grade: as mais exigidas como pré-requisito.
