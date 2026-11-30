@@ -1,5 +1,5 @@
-pandas
-pdfplumber
-neo4j
-python-dotenv
-jupyterlab
+pandas==3.1.1
+pdfplumber==0.11.11
+neo4j==6.4.1
+python-dotenv==1.2.4
+jupyterlab==4.6.6

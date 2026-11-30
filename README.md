@@ -24,13 +24,89 @@
 > [!NOTE]
 > Trabalho final de Bancos de Dados Não Convencionais **(BD3)**, com o Prof. Daniel de Oliveira, no Instituto de Computação.
 
+## Como rodar
+
+Leva uns 5 minutos na primeira vez, por causa do download da imagem do Neo4j. O ETL em si roda em cerca de 1 minuto.
+
+**Versões usadas**
+
+| Ferramenta | Versão |
+|---|---|
+| Python | 3.14.4 |
+| pandas | 3.1.1 |
+| pdfplumber | 0.11.11 |
+| neo4j (driver Python) | 6.4.1 |
+| python-dotenv | 1.2.4 |
+| jupyterlab | 4.6.6 |
+| Neo4j | 5.26.34 Community (imagem Docker `neo4j:5.26.34`, com APOC) |
+| Docker | 29.1.3 |
+| Docker Compose | 2.40.3 |
+
+Testado no Ubuntu. As versões das bibliotecas estão fixas no `requirements.txt` e a do Neo4j no `docker-compose.yml`.
+
+**1. Subir o Neo4j**
+
+Na pasta do projeto:
+
+```bash
+docker compose up -d
+docker compose ps
+```
+
+Repita o `docker compose ps` até a coluna STATUS mostrar `(healthy)`. Só então siga para o passo 3, porque o notebook conecta no banco logo na primeira célula.
+
+O Neo4j Browser fica em http://localhost:7474, com usuário `neo4j` e senha `neo4j12345`.
+
+**2. Instalar as bibliotecas**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate        # no Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+**3. Rodar o ETL**
+
+```bash
+jupyter lab etl.ipynb
+```
+
+No Jupyter, use **Kernel → Restart Kernel and Run All Cells**. No VS Code, abra o `etl.ipynb`, escolha o Python do `.venv` como kernel e use **Restart** e **Run All**.
+
+O notebook lê os PDFs, gera as tabelas em `data/processed/`, carrega no Neo4j e confere o resultado. Deu certo se, na seção 4 (Validação), aparecer:
+- 6 Curso, 42 Departamento e 356 Disciplina;
+- `ok = True` em todas as linhas das checagens 3 e 4;
+- `0` duplicados e `0` problemas.
+
+**4. Rodar as consultas**
+
+Abra http://localhost:7474 e cole as consultas de `cypher/queries.cypher`, uma por vez.
+
+**Para desligar**
+
+```bash
+docker compose down      # desliga o Neo4j (os dados ficam salvos)
+docker compose down -v   # desliga e apaga o banco
+```
+
+**Se der erro**
+
+| Erro | O que fazer |
+|---|---|
+| `ServiceUnavailable` na primeira célula | O Neo4j ainda não subiu. Espere o `(healthy)` no `docker compose ps`. |
+| `AuthError` / `Unauthorized` | O volume tem um banco antigo com outra senha. Rode `docker compose down -v` e `docker compose up -d`. |
+| Porta 7474 ou 7687 em uso | Outro Neo4j está rodando. Veja com `docker ps` e pare o outro container. |
+| `ModuleNotFoundError` | O kernel do notebook não é o Python do `.venv`. Troque o kernel e rode de novo. |
+
+Para usar outra senha, crie um arquivo `.env` na raiz com `NEO4J_PASSWORD=sua_senha` antes do passo 1. O notebook lê o mesmo `.env`.
+
 ## Sobre o trabalho
 
 Usamos duas áreas da disciplina: **ETL** e **NoSQL de grafos**.
 
 - **Fonte:** matrizes curriculares 2026 de Biomedicina, Enfermagem, Farmácia, Medicina, Medicina Veterinária e Odontologia, em PDF.
 - **ETL:** o `etl.ipynb` lê os PDFs com `pdfplumber`, trata os dados com `pandas` e carrega no Neo4j.
-- **Grafo:** Neo4j 5 rodando no Docker.
+- **Grafo:** Neo4j 5.26 rodando no Docker.
 
 Ficamos só com as disciplinas **obrigatórias**, que formam a grade que todo aluno do curso segue. As optativas são descartadas no Transform.
 
@@ -50,43 +126,6 @@ Ficamos só com as disciplinas **obrigatórias**, que formam a grade que todo al
 - **`periodo` fica em `OFERECE`, e não na disciplina.** A mesma disciplina pode estar em períodos diferentes em cada curso.
 - **`Departamento` é nó.** Assim dá para agrupar e navegar pelas disciplinas de cada departamento.
 - **`EQUIVALE_A` liga cursos diferentes.** Cada curso usa códigos próprios para matérias parecidas.
-
-## Como rodar
-
-**Pré-requisitos:** Docker, Python 3 e VS Code (ou Jupyter).
-
-**1. Instalar as bibliotecas**
-
-```bash
-pip install -r requirements.txt
-```
-
-No Ubuntu, se o `pip` reclamar de ambiente gerenciado, use `pip install --user --break-system-packages -r requirements.txt`.
-
-**2. Subir o Neo4j**
-
-```bash
-docker compose up -d
-```
-
-Espere uns 20 segundos e abra http://localhost:7474. Usuário `neo4j`, senha `neo4j12345`.
-
-Para usar outra senha, crie um arquivo `.env` na raiz com `NEO4J_PASSWORD=sua_senha` antes de subir o Docker. O notebook lê o mesmo `.env`.
-
-**3. Rodar o ETL**
-
-Abra o `etl.ipynb` e rode tudo (**Restart → Run All**). Ele lê os PDFs, gera as tabelas em `data/processed/`, carrega no Neo4j e confere o resultado no fim.
-
-**4. Rodar as consultas**
-
-Copie as consultas de `cypher/queries.cypher` para o Neo4j Browser.
-
-**Para desligar:**
-
-```bash
-docker compose down      # desliga o Neo4j (os dados ficam salvos)
-docker compose down -v   # para e apaga o banco
-```
 
 ## Validação
 
